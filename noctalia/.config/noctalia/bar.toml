@@ -1,0 +1,55 @@
+[bar.default]
+# Style 
+background_opacity = 1
+shadow = false
+compositor_blur = true
+concave_edge_corners = true
+margin_edge = 0
+margin_ends = 12
+radius_bottom_left = 0
+radius_bottom_right = 0
+radius_top_left = 0
+radius_top_right = 0
+scale = 1
+
+thickness = 35
+
+# Widgets Position
+start = ["workspaces", "spacer_1", "group:g1"]
+center = ["launcher", "clock"]
+end = [
+  "spacer_1",
+  "tray",
+  "notifications",
+  "bluetooth",
+  "network",
+  "volume",
+  "session",
+  "control-center",
+]
+
+# Workspaces Widget
+[widget.workspaces]
+style = "regular"
+active_pill_size = 2.5
+capsule = true
+capsule_fill = "on_primary"
+inactive_pill_size = 1.0
+pill_scale = 0.80
+show_labels = false
+hide_when_empty = false
+
+# Bluetooth Widget
+[widget.bluetooth]
+peek = true
+
+[widget.bluetooth.actions]
+left = "panel-open control-center bluetooth"
+
+# Network Widget
+[widget.network]
+show_label = false
+
+# Control Center Widget
+[widget.control-center]
+glyph = "switch-horizontal"
